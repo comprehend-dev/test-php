@@ -1,0 +1,19 @@
+{
+    "name": "comprehend-dev/cli-tool",
+    "description": "A command-line tool that converts temperatures and lengths.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "symfony/console": "^7.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "Convert\\": "src/"
+        }
+    },
+    "bin": ["bin/convert"],
+    "config": {
+        "sort-packages": true
+    }
+}

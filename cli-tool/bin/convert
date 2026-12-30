@@ -1,0 +1,13 @@
+#!/usr/bin/env php
+<?php
+
+require __DIR__.'/../vendor/autoload.php';
+
+use Convert\Command\LengthCommand;
+use Convert\Command\TemperatureCommand;
+use Symfony\Component\Console\Application;
+
+$application = new Application('convert', '0.1.0');
+$application->add(new TemperatureCommand());
+$application->add(new LengthCommand());
+$application->run();

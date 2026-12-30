@@ -1,0 +1,19 @@
+{
+    "name": "comprehend-dev/micro-service",
+    "description": "A Slim service that keeps per-key rate limits.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "slim/slim": "^4.14",
+        "slim/psr7": "^1.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "RateLimit\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

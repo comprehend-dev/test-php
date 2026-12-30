@@ -1,0 +1,14 @@
+vendor/
+.phpunit.cache/
+.phpunit.result.cache
+.idea/
+web-api/.env
+web-api/storage/*.key
+web-api/storage/app/*
+!web-api/storage/app/.gitkeep
+web-api/storage/framework/*/*
+!web-api/storage/framework/*/.gitkeep
+web-api/storage/logs/*
+!web-api/storage/logs/.gitkeep
+web-api/bootstrap/cache/*
+!web-api/bootstrap/cache/.gitkeep

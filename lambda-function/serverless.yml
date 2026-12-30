@@ -1,0 +1,19 @@
+service: report-summary
+
+provider:
+  name: aws
+  region: eu-central-1
+
+plugins:
+  - ./vendor/bref/bref
+
+functions:
+  summarize:
+    handler: handler.php
+    runtime: php-83
+    events:
+      - s3:
+          bucket: reports
+          event: s3:ObjectCreated:*
+          rules:
+            - suffix: .csv
